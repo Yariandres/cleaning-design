@@ -7,7 +7,7 @@ This repo is the **design studio** for a one-person mobile cleaning business in 
 - All design work goes to the **web-designer** agent (`.claude/agents/web-designer.md`).
 - Read first: `docs/brand.md`, `design/brief.md`, `DESIGN.md`, `design/references/`, `docs/prd.md`.
 - Work in progress lives in `prototypes/`. Only owner-approved work goes into `handoff/`, in the format of `handoff/README.md`.
-- **GitHub is the contract, Figma is the visuals.** Each approved handover is tagged (`stroller-v1`); the developer reads this repo at that tag and pulls visuals from the linked Figma frames. Nothing is copied between repos.
+- **GitHub is the contract, Pencil is the visuals** (since 2026-12-04, replaces Figma). Each approved handover is tagged (`stroller-v1`); the developer reads this repo at that tag, including the `.pen` file in the page's `design/` folder. Nothing is copied between repos.
 - **Listen to the developer.** Before every job, read `docs/design-constraints.md` in cleaning-sell-system and any open issues here labelled `dev-note`. Technical constraints (UI library, icons, fonts, breakpoints, image formats, animation, forms) are binding; if one conflicts with `DESIGN.md` or hurts the design, raise it with the owner instead of ignoring it. Apply each dev note, comment what changed, and close it.
 - **Work from the SEO brief.** Each page starts with an "SEO brief: <page>" issue from the SEO desk ([cleaning-seo](https://github.com/Yariandres/cleaning-seo)). Its headings, FAQ questions and layout needs (visible price, real-text H1 and FAQ) are requirements; wording stays in the brand voice. Ask questions on that issue. Don't start a page without its brief unless the owner says so.
 - This repo never contains the production app, its stack or its server logic.
@@ -32,6 +32,8 @@ This repo is the **design studio** for a one-person mobile cleaning business in 
 - Brand: **Nowiutko** — chamomile symbol, freshness voice, one look across all services with a light accent per service. Source of truth: `docs/brand.md`. The logo is now in scope (from the chamomile symbol), with the owner's approval.
 
 ## What's next
+
+**HOMEPAGE REDESIGN (owner, 4 Dec 2026):** the pause is lifted for the homepage, towards the long-term "reception desk" direction, **one section at a time**, designed with the owner in the main session (not via the web-designer agent), in Pencil. **1. Hero: handed over as `homepage-v1` (2026-12-04).** Waiting for a larger portrait, a real cleaning photo and the SEO desk's view on the differences (README §9). Next section: "Co mamy wyczyścić?" service tiles (owner sends examples first).
 
 **PAUSED (owner, 17 Nov 2026).** The designer is paused: don't start new jobs. The SEO desk now writes copy and page specs, and the developer builds from the existing design system. Handovers up to `stroller-v1.4` (stroller photos, 2026-11-17) stand. Open proposals (stroller hero story strip, regenerating `screens/29`, the photo share image) are parked until the owner brings the designer back.
 

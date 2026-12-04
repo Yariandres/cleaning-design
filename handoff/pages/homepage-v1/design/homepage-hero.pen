@@ -1,0 +1,1939 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Xa9gW",
+          "x": 0,
+          "y": 2040,
+          "name": "APPROVED · Homepage hero 1440",
+          "clip": true,
+          "width": 1440,
+          "height": 860,
+          "fill": "$nw-paper",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "K86w1I",
+              "name": "Header (unchanged)",
+              "width": "fill_container",
+              "height": 88,
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                160
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QWMxN",
+                  "name": "Logo",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 12,
+                      "id": "E4Z4Wj",
+                      "name": "Mark",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../../brand/logo/png/icon-512.png",
+                        "mode": "cover"
+                      },
+                      "width": 48,
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "jqgTn",
+                      "name": "Wordmark",
+                      "fill": "$nw-ink",
+                      "content": "Nowiutko",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pUoZF",
+                  "name": "Header actions",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pW0lc",
+                      "name": "Phone",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "DZivV",
+                          "name": "Icon phone",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "phone",
+                          "library": "lucide",
+                          "fill": "$nw-ink"
+                        },
+                        {
+                          "type": "text",
+                          "id": "jU5Xq",
+                          "name": "Number",
+                          "fill": "$nw-ink",
+                          "content": "736 369 704",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZPrxT",
+                      "name": "UButton Wyślij zdjęcia na WhatsApp",
+                      "height": 48,
+                      "fill": "$nw-primary",
+                      "cornerRadius": 999,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        28
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "wuHtK",
+                          "name": "Icon camera",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "camera",
+                          "library": "lucide",
+                          "fill": "$nw-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lBrAX",
+                          "name": "Label",
+                          "fill": "$nw-white",
+                          "content": "Wyślij zdjęcia na WhatsApp",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vuDfz",
+              "name": "UPageHero horizontal",
+              "width": "fill_container",
+              "height": 660,
+              "gap": 64,
+              "padding": [
+                0,
+                160
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ysWfJ",
+                  "name": "Text column",
+                  "width": 560,
+                  "layout": "vertical",
+                  "gap": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "llPrQ",
+                      "name": "UBadge voice line",
+                      "fill": "$nw-primary-100",
+                      "cornerRadius": 999,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "leSgf",
+                          "name": "Sun dot",
+                          "fill": "$nw-sun",
+                          "width": 10,
+                          "height": 10
+                        },
+                        {
+                          "type": "text",
+                          "id": "TkigE",
+                          "name": "Badge text",
+                          "fill": "$nw-primary-900",
+                          "content": "Świeżo i jak nowe — bez wychodzenia z domu.",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "TZBzF",
+                      "name": "H1",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 50,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eDQ8z",
+                      "name": "Lede",
+                      "fill": "$nw-body",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Przyjeżdżamy z własnym sprzętem i pierzemy u Ciebie, na miejscu: wózki, foteliki, kanapy, materace, dywany i wnętrza aut.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 19,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Q54TrD",
+                      "name": "Links",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fcLx3",
+                          "name": "UButton Wyślij zdjęcia na WhatsApp",
+                          "height": 56,
+                          "fill": "$nw-primary",
+                          "cornerRadius": 999,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            28
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "putD0",
+                              "name": "Icon camera",
+                              "width": 20,
+                              "height": 20,
+                              "icon": "camera",
+                              "library": "lucide",
+                              "fill": "$nw-white"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BQuI0",
+                              "name": "Label",
+                              "fill": "$nw-white",
+                              "content": "Wyślij zdjęcia na WhatsApp",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "oEOHD",
+                          "name": "UButton 736 369 704",
+                          "height": 56,
+                          "fill": "#00000000",
+                          "cornerRadius": 999,
+                          "stroke": "$nw-ink",
+                          "strokeWidth": 2,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            28
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "fycbH",
+                              "name": "Icon phone",
+                              "width": 20,
+                              "height": 20,
+                              "icon": "phone",
+                              "library": "lucide",
+                              "fill": "$nw-ink"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hIRc0",
+                              "name": "Label",
+                              "fill": "$nw-ink",
+                              "content": "736 369 704",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "r8iev",
+                      "name": "Hours",
+                      "fill": "$nw-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "2–3 zdjęcia wystarczą. Cenę podamy dziś.\nOdpisujemy pn–pt 9:00–17:00, sob 9:00–14:00",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aCz3d",
+                  "name": "Visual (default slot)",
+                  "width": 496,
+                  "height": 580,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Eo7kP",
+                      "x": 0,
+                      "y": 20,
+                      "name": "Portrait panel",
+                      "clip": true,
+                      "width": 496,
+                      "height": 540,
+                      "fill": "$nw-primary-100",
+                      "cornerRadius": 32,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "YDJ9b",
+                          "x": 318,
+                          "y": 44,
+                          "name": "Sun circle",
+                          "fill": "$nw-sun",
+                          "width": 132,
+                          "height": 132
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "KinuE",
+                          "x": -12,
+                          "y": 20,
+                          "name": "Owner portrait",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../assets/owner-portrait-500.png",
+                            "mode": "cover"
+                          },
+                          "width": 520,
+                          "height": 520
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uHqbp",
+                      "x": -44,
+                      "y": 400,
+                      "name": "Service photo card",
+                      "width": 200,
+                      "fill": "$nw-white",
+                      "cornerRadius": 18,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#12302B29",
+                        "offset": {
+                          "x": 0,
+                          "y": 12
+                        },
+                        "blur": 32
+                      },
+                      "layout": "vertical",
+                      "gap": 8,
+                      "padding": 8,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 12,
+                          "id": "uJW7w",
+                          "name": "Service photo",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "../assets/hero-service-480x320.jpg",
+                            "mode": "cover"
+                          },
+                          "width": "fill_container",
+                          "height": 120
+                        },
+                        {
+                          "type": "text",
+                          "id": "ax3wv",
+                          "name": "Caption",
+                          "fill": "$nw-ink",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Pierzemy u Ciebie",
+                          "lineHeight": 1.5,
+                          "textAlign": "center",
+                          "fontFamily": "$font-body",
+                          "fontSize": 14,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "i57ew",
+              "name": "Promise row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                160
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vAXEO",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "ORs6M",
+                      "name": "Icon clock",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "alarm-clock",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YXh4G",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Przyjeżdżamy na czas.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "uchaC",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "Z3pjPv",
+                      "name": "Icon tag",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "tag",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "W6MRt",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Płacisz tyle, ile podaliśmy ze zdjęć.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Cf4IM",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "GjFF0",
+                      "name": "Icon rotate-ccw",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "rotate-ccw",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NFaVI",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Jeśli coś wyjdzie po wyschnięciu, wracamy za darmo.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cBfug",
+          "x": 0,
+          "y": 3060,
+          "name": "Not chosen · Hero 2 dark 1440",
+          "clip": true,
+          "width": 1440,
+          "height": 860,
+          "fill": "$nw-primary-800",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "LeUcc",
+              "name": "Header (unchanged)",
+              "width": "fill_container",
+              "height": 88,
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                160
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fcV5x",
+                  "name": "Logo",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 12,
+                      "id": "MFY8u",
+                      "name": "Mark",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../../brand/logo/png/icon-512.png",
+                        "mode": "cover"
+                      },
+                      "width": 48,
+                      "height": 48
+                    },
+                    {
+                      "type": "text",
+                      "id": "CULNj",
+                      "name": "Wordmark",
+                      "fill": "$nw-ink",
+                      "content": "Nowiutko",
+                      "fontFamily": "$font-display",
+                      "fontSize": 26,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LDsAE",
+                  "name": "Header actions",
+                  "gap": 24,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ai3X9",
+                      "name": "Phone",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "qque2",
+                          "name": "Icon phone",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "phone",
+                          "library": "lucide",
+                          "fill": "$nw-ink"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BReiS",
+                          "name": "Number",
+                          "fill": "$nw-ink",
+                          "content": "736 369 704",
+                          "fontFamily": "$font-body",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "D2tyi",
+                      "name": "UButton Wyślij zdjęcia na WhatsApp",
+                      "height": 48,
+                      "fill": "$nw-primary",
+                      "cornerRadius": 999,
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        28
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Uhnyz",
+                          "name": "Icon camera",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "camera",
+                          "library": "lucide",
+                          "fill": "$nw-white"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J7Bo7P",
+                          "name": "Label",
+                          "fill": "$nw-white",
+                          "content": "Wyślij zdjęcia na WhatsApp",
+                          "fontFamily": "$font-body",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JYEMg",
+              "name": "UPageHero dark",
+              "width": "fill_container",
+              "height": 660,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 270,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#06231D",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0E6E5C",
+                    "position": 1
+                  }
+                ]
+              },
+              "gap": 40,
+              "padding": [
+                0,
+                160
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CpMwJ",
+                  "name": "Text column",
+                  "width": 600,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "imJG0",
+                      "name": "UBadge voice line",
+                      "fill": "#FFFFFF1F",
+                      "cornerRadius": 999,
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "J3GWla",
+                          "name": "Sun dot",
+                          "fill": "$nw-sun",
+                          "width": 10,
+                          "height": 10
+                        },
+                        {
+                          "type": "text",
+                          "id": "G7Hit",
+                          "name": "Badge text",
+                          "fill": "$nw-white",
+                          "content": "Świeżo i jak nowe — bez wychodzenia z domu",
+                          "fontFamily": "$font-body",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "tDLvo",
+                      "name": "H1",
+                      "fill": "$nw-white",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-display",
+                      "fontSize": 54,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CuvwW",
+                      "name": "Lede",
+                      "fill": "$nw-primary-100",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Wózki, foteliki, kanapy, materace, dywany i wnętrza aut. Przyjeżdżamy ze sprzętem i pierzemy na miejscu.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 19,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MYePG",
+                      "name": "Links",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "GGmDm",
+                          "name": "UButton Wyślij zdjęcia na WhatsApp",
+                          "height": 56,
+                          "fill": "$nw-white",
+                          "cornerRadius": 999,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            28
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "shvqm",
+                              "name": "Icon camera",
+                              "width": 20,
+                              "height": 20,
+                              "icon": "camera",
+                              "library": "lucide",
+                              "fill": "$nw-primary-900"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BDNET",
+                              "name": "Label",
+                              "fill": "$nw-primary-900",
+                              "content": "Wyślij zdjęcia na WhatsApp",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "naauk",
+                          "name": "UButton 736 369 704",
+                          "height": 56,
+                          "fill": "#00000000",
+                          "cornerRadius": 999,
+                          "stroke": "$nw-white",
+                          "strokeWidth": 2,
+                          "gap": 10,
+                          "padding": [
+                            0,
+                            28
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "j2AAr",
+                              "name": "Icon phone",
+                              "width": 20,
+                              "height": 20,
+                              "icon": "phone",
+                              "library": "lucide",
+                              "fill": "$nw-white"
+                            },
+                            {
+                              "type": "text",
+                              "id": "LJdLD",
+                              "name": "Label",
+                              "fill": "$nw-white",
+                              "content": "736 369 704",
+                              "fontFamily": "$font-body",
+                              "fontSize": 17,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Qryop",
+                      "name": "Hours",
+                      "fill": "$nw-primary-200",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "2–3 zdjęcia wystarczą. Odpisujemy pn–pt 9:00–17:00, sob 9:00–14:00",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YMg4I",
+                  "name": "Visual",
+                  "width": 480,
+                  "height": "fill_container",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "ZrIS7",
+                      "x": 10,
+                      "y": 80,
+                      "name": "Halo",
+                      "fill": "$nw-primary-100",
+                      "width": 470,
+                      "height": 470
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "RBql7",
+                      "x": 356,
+                      "y": 78,
+                      "name": "Sun circle",
+                      "fill": "$nw-sun",
+                      "width": 96,
+                      "height": 96
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Nf2Yu",
+                      "x": -45,
+                      "y": 90,
+                      "name": "Owner portrait",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../assets/owner-portrait-500.png",
+                        "mode": "cover"
+                      },
+                      "width": 570,
+                      "height": 570
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vjvoX",
+              "name": "Promise row",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                160
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "K0gRDv",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "zFiUD",
+                      "name": "Icon clock",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "alarm-clock",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "D9qVD",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Przyjeżdżamy na czas",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kfRMB",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "W7uULw",
+                      "name": "Icon tag",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "tag",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "p4CPKY",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Płacisz tyle, ile podaliśmy ze zdjęć",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LorOr",
+                  "name": "Promise",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "e5tLm",
+                      "name": "Icon rotate-ccw",
+                      "width": 22,
+                      "height": 22,
+                      "icon": "rotate-ccw",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DT3EB",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "content": "Coś wyszło po wyschnięciu? Wracamy za darmo",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "wUZj1",
+          "x": 1520,
+          "y": 2040,
+          "name": "APPROVED · Homepage hero 390",
+          "clip": true,
+          "width": 390,
+          "fill": "$nw-paper",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "o9cc0A",
+              "name": "Header (unchanged)",
+              "width": "fill_container",
+              "height": 64,
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CoSTn",
+                  "name": "Logo",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 10,
+                      "id": "YFZs8",
+                      "name": "Mark",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../../brand/logo/png/icon-512.png",
+                        "mode": "cover"
+                      },
+                      "width": 40,
+                      "height": 40
+                    },
+                    {
+                      "type": "text",
+                      "id": "kaQaS",
+                      "name": "Wordmark",
+                      "fill": "$nw-ink",
+                      "content": "Nowiutko",
+                      "fontFamily": "$font-display",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NMt8a",
+                  "name": "Phone",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "g1VNq",
+                      "name": "Icon phone",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "phone",
+                      "library": "lucide",
+                      "fill": "$nw-ink"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gbrMm",
+                      "name": "Number",
+                      "fill": "$nw-ink",
+                      "content": "736 369 704",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "x0GwE",
+              "name": "Text",
+              "width": "fill_container",
+              "fill": "#00000000",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                20,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aSAnz",
+                  "name": "UBadge voice line",
+                  "fill": "$nw-primary-100",
+                  "cornerRadius": 999,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "HKkCf",
+                      "name": "Sun dot",
+                      "fill": "$nw-sun",
+                      "width": 10,
+                      "height": 10
+                    },
+                    {
+                      "type": "text",
+                      "id": "GuGx3",
+                      "name": "Badge text",
+                      "fill": "$nw-primary-900",
+                      "content": "Świeżo i jak nowe — bez wychodzenia z domu.",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "r4E9W",
+                  "name": "H1",
+                  "fill": "$nw-ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach",
+                  "lineHeight": 1.1,
+                  "fontFamily": "$font-display",
+                  "fontSize": 31,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "zZAOo",
+                  "name": "Lede",
+                  "fill": "$nw-body",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Przyjeżdżamy z własnym sprzętem i pierzemy u Ciebie, na miejscu: wózki, foteliki, kanapy, materace, dywany i wnętrza aut.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "G3Mjf",
+                  "name": "UButton Wyślij zdjęcia na WhatsApp",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "$nw-primary",
+                  "cornerRadius": 999,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "YvEO8",
+                      "name": "Icon camera",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "camera",
+                      "library": "lucide",
+                      "fill": "$nw-white"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QctAg",
+                      "name": "Label",
+                      "fill": "$nw-white",
+                      "content": "Wyślij zdjęcia na WhatsApp",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ljZHD",
+                  "name": "UButton Zadzwoń: 736 369 704",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#00000000",
+                  "cornerRadius": 999,
+                  "stroke": "$nw-ink",
+                  "strokeWidth": 2,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "pW6aR",
+                      "name": "Icon phone",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "phone",
+                      "library": "lucide",
+                      "fill": "$nw-ink"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RosfT",
+                      "name": "Label",
+                      "fill": "$nw-ink",
+                      "content": "Zadzwoń: 736 369 704",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "nYT1b",
+                  "name": "Hours",
+                  "fill": "$nw-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "2–3 zdjęcia wystarczą. Cenę podamy dziś.\nOdpisujemy pn–pt 9:00–17:00, sob 9:00–14:00",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "byX9V",
+              "name": "Visual wrap",
+              "width": "fill_container",
+              "fill": "#00000000",
+              "padding": [
+                0,
+                16,
+                16,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nfSgN",
+                  "name": "Visual",
+                  "clip": true,
+                  "width": 358,
+                  "height": 340,
+                  "fill": "$nw-primary-100",
+                  "cornerRadius": 24,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "H3nEtt",
+                      "x": 272,
+                      "y": 24,
+                      "name": "Sun circle",
+                      "fill": "$nw-sun",
+                      "width": 68,
+                      "height": 68
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "vm6PX",
+                      "x": 4,
+                      "y": -10,
+                      "name": "Owner portrait",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../assets/owner-portrait-500.png",
+                        "mode": "cover"
+                      },
+                      "width": 370,
+                      "height": 370
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WKsrT",
+              "name": "Promise list",
+              "width": "fill_container",
+              "fill": "$nw-white",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eNymZ",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "W7Uyh",
+                      "name": "Icon alarm-clock",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "alarm-clock",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ekgwu",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Przyjeżdżamy na czas.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SUQwK",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "JETJ3",
+                      "name": "Icon tag",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "tag",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LtbrV",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Płacisz tyle, ile podaliśmy ze zdjęć.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "E2IU7p",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "Gdfrj",
+                      "name": "Icon rotate-ccw",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "rotate-ccw",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ceups",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Jeśli coś wyjdzie po wyschnięciu, wracamy za darmo.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "N9JPVB",
+          "x": 1520,
+          "y": 3060,
+          "name": "Not chosen · Hero 2 dark 390",
+          "clip": true,
+          "width": 390,
+          "fill": "$nw-primary-800",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "PYahs",
+              "name": "Header (unchanged)",
+              "width": "fill_container",
+              "height": 64,
+              "fill": "$nw-white",
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wtLiF",
+                  "name": "Logo",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 10,
+                      "id": "y8Lb5p",
+                      "name": "Mark",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../../../brand/logo/png/icon-512.png",
+                        "mode": "cover"
+                      },
+                      "width": 40,
+                      "height": 40
+                    },
+                    {
+                      "type": "text",
+                      "id": "AHqjY",
+                      "name": "Wordmark",
+                      "fill": "$nw-ink",
+                      "content": "Nowiutko",
+                      "fontFamily": "$font-display",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon",
+                  "id": "lflWC",
+                  "name": "Icon phone",
+                  "width": 24,
+                  "height": 24,
+                  "icon": "phone",
+                  "library": "lucide",
+                  "fill": "$nw-ink"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "W9QQY",
+              "name": "Text",
+              "width": "fill_container",
+              "fill": "$nw-primary-900",
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                20,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nE9KQ",
+                  "name": "UBadge voice line",
+                  "fill": "#FFFFFF1F",
+                  "cornerRadius": 999,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "oeqhY",
+                      "name": "Sun dot",
+                      "fill": "$nw-sun",
+                      "width": 10,
+                      "height": 10
+                    },
+                    {
+                      "type": "text",
+                      "id": "AN7OV",
+                      "name": "Badge text",
+                      "fill": "$nw-white",
+                      "content": "Świeżo i jak nowe — bez wychodzenia z domu",
+                      "fontFamily": "$font-body",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "D43ZBc",
+                  "name": "H1",
+                  "fill": "$nw-white",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach",
+                  "lineHeight": 1.1,
+                  "fontFamily": "$font-display",
+                  "fontSize": 31,
+                  "fontWeight": "800"
+                },
+                {
+                  "type": "text",
+                  "id": "F4dUHt",
+                  "name": "Lede",
+                  "fill": "$nw-primary-100",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Wózki, foteliki, kanapy, materace, dywany i wnętrza aut. Przyjeżdżamy ze sprzętem i pierzemy na miejscu.",
+                  "lineHeight": 1.5,
+                  "fontFamily": "$font-body",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "oEeHp",
+                  "name": "UButton Wyślij zdjęcia na WhatsApp",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "$nw-white",
+                  "cornerRadius": 999,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "N1zpR",
+                      "name": "Icon camera",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "camera",
+                      "library": "lucide",
+                      "fill": "$nw-primary-900"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IsHNp",
+                      "name": "Label",
+                      "fill": "$nw-primary-900",
+                      "content": "Wyślij zdjęcia na WhatsApp",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HxEzA",
+                  "name": "UButton Zadzwoń: 736 369 704",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "#00000000",
+                  "cornerRadius": 999,
+                  "stroke": "$nw-white",
+                  "strokeWidth": 2,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    28
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "pfEGw",
+                      "name": "Icon phone",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "phone",
+                      "library": "lucide",
+                      "fill": "$nw-white"
+                    },
+                    {
+                      "type": "text",
+                      "id": "a9Euz",
+                      "name": "Label",
+                      "fill": "$nw-white",
+                      "content": "Zadzwoń: 736 369 704",
+                      "fontFamily": "$font-body",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "XL56j",
+                  "name": "Hours",
+                  "fill": "$nw-primary-200",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Odpisujemy pn–pt 9:00–17:00, sob 9:00–14:00",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "INlfC",
+              "name": "Visual wrap",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#06231D",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0E6E5C",
+                    "position": 1
+                  }
+                ]
+              },
+              "padding": [
+                0,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RVUl5",
+                  "name": "Visual",
+                  "clip": true,
+                  "width": 358,
+                  "height": 340,
+                  "fill": "#00000000",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "uy48O",
+                      "x": 19,
+                      "y": 20,
+                      "name": "Halo",
+                      "fill": "$nw-primary-100",
+                      "width": 320,
+                      "height": 320
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "beGeT",
+                      "x": 272,
+                      "y": 24,
+                      "name": "Sun circle",
+                      "fill": "$nw-sun",
+                      "width": 68,
+                      "height": 68
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "yZi3L",
+                      "x": -6,
+                      "y": -30,
+                      "name": "Owner portrait",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "../assets/owner-portrait-500.png",
+                        "mode": "cover"
+                      },
+                      "width": 370,
+                      "height": 370
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IH7pX",
+              "name": "Promise list",
+              "width": "fill_container",
+              "fill": "$nw-white",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "t32SXS",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "enx08",
+                      "name": "Icon alarm-clock",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "alarm-clock",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AGaPZ",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Przyjeżdżamy na czas",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Pk7IY",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "v1vVX",
+                      "name": "Icon tag",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "tag",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "QEjzE",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Płacisz tyle, ile podaliśmy ze zdjęć",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dny4u",
+                  "name": "Promise",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "fhm86",
+                      "name": "Icon rotate-ccw",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "rotate-ccw",
+                      "library": "lucide",
+                      "fill": "$nw-primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UNP0X",
+                      "name": "Promise text",
+                      "fill": "$nw-ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Coś wyszło po wyschnięciu? Wracamy za darmo",
+                      "lineHeight": 1.5,
+                      "fontFamily": "$font-body",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "nw-paper": {
+      "type": "color",
+      "value": "#F5FAF8"
+    },
+    "nw-hero": {
+      "type": "color",
+      "value": "#EEF8F4"
+    },
+    "nw-line": {
+      "type": "color",
+      "value": "#CFE3DB"
+    },
+    "nw-muted": {
+      "type": "color",
+      "value": "#4E6B65"
+    },
+    "nw-body": {
+      "type": "color",
+      "value": "#304D47"
+    },
+    "nw-ink": {
+      "type": "color",
+      "value": "#12302B"
+    },
+    "nw-primary": {
+      "type": "color",
+      "value": "#0E6E5C"
+    },
+    "nw-primary-700": {
+      "type": "color",
+      "value": "#0B473B"
+    },
+    "font-display": {
+      "type": "string",
+      "value": "Bricolage Grotesque"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Figtree"
+    },
+    "nw-primary-100": {
+      "type": "color",
+      "value": "#D7F3E6"
+    },
+    "nw-primary-200": {
+      "type": "color",
+      "value": "#A0E2CD"
+    },
+    "nw-primary-900": {
+      "type": "color",
+      "value": "#06231D"
+    },
+    "nw-primary-800": {
+      "type": "color",
+      "value": "#09342C"
+    },
+    "nw-sun": {
+      "type": "color",
+      "value": "#FFD45C"
+    },
+    "nw-white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  },
+  "fileToken": "5501436f-47b0-4f8c-a3d7-683a2bfeb627"
+}

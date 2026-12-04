@@ -2,7 +2,7 @@
 
 How approved design reaches the developer agent (repo [cleaning-sell-system](https://github.com/Yariandres/cleaning-sell-system)).
 
-**GitHub is the contract, Figma is the visuals.** This folder says *what* is approved, for which issues, with which states and data; Figma holds the exact layout and assets. Nothing is copied between repos: the developer reads this repo directly at a version tag. Work in progress stays in `prototypes/` and Figma pages marked WIP.
+**GitHub is the contract, Pencil is the visuals** (since 2026-12-04; earlier handovers had no design file). This folder says *what* is approved, for which issues, with which states and data; the Pencil file (`pages/<page>/design/*.pen`, frames named "APPROVED · …") shows the layout, and the HTML reference in `prototypes/` wins on sizes. Where the text below says Figma, read Pencil. Nothing is copied between repos: the developer reads this repo directly at a version tag. Work in progress stays in `prototypes/` and Figma pages marked WIP.
 
 ## Structure
 

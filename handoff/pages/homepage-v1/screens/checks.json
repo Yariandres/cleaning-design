@@ -1,0 +1,79 @@
+{
+ "320x640": {
+  "scrollW": 320,
+  "pageH": 1174,
+  "h1Bottom": 355,
+  "whatsappBottom": 542,
+  "callBottom": 602,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "375x667": {
+  "scrollW": 375,
+  "pageH": 1154,
+  "h1Bottom": 303,
+  "whatsappBottom": 490,
+  "callBottom": 550,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "390x844": {
+  "scrollW": 390,
+  "pageH": 1108,
+  "h1Bottom": 269,
+  "whatsappBottom": 430,
+  "callBottom": 490,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "768x1024": {
+  "scrollW": 768,
+  "pageH": 1109,
+  "h1Bottom": 294,
+  "whatsappBottom": 428,
+  "callBottom": 428,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "900x800": {
+  "scrollW": 900,
+  "pageH": 850,
+  "h1Bottom": 404,
+  "whatsappBottom": 582,
+  "callBottom": 642,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "1024x768": {
+  "scrollW": 1024,
+  "pageH": 768,
+  "h1Bottom": 360,
+  "whatsappBottom": 509,
+  "callBottom": 509,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ },
+ "1440x900": {
+  "scrollW": 1440,
+  "pageH": 900,
+  "h1Bottom": 425,
+  "whatsappBottom": 574,
+  "callBottom": 574,
+  "small": 0,
+  "broken": 0,
+  "h1": 1,
+  "fonts": 3
+ }
+}
