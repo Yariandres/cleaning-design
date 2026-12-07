@@ -1,5 +1,7 @@
 # Handoff changelog
 
+2026-12-07 — `homepage-v2` — Homepage services as a bento: stroller tile largest (link to its page), sofa, mattress, rug and car tiles with a one-line promise, "od" price from data, "Teraz w sezonie" badge and a labelled "Wycena na WhatsApp" link; compact rows on phones; icon placeholders until photos exist. cleaning-sell-system #43, #13.
+
 2026-12-04 — `homepage-v1` — New homepage hero (replaces the icon story board): voice-line pill, H1 in ink, owner's portrait on a mint panel with a sun circle, small cleaning photo card from 900px, new strip with the master promise. First handover with Pencil as the visuals. cleaning-sell-system #43, #13.
 
 2026-11-17 — `stroller-v1.4` — Photos for the stroller page: all slots filled (4 problem cards, car-seat section, share-image photo) from the owner's supplied images, exported as JPG by slot in `photos/` with `photos.json` (slot, ratio, size, Polish alt, focal point, status); before/after section now live with one generated pair (owner override of the "no invented before/after" rule, first launch only, replace with real photos later); share image: the photo variant still fails at chat sizes, so the no-photo variant stays final; all images are generated and owner-supplied (licence record in README §8); "Ilustracja" label not decided; screens regenerated, `32`–`33` new, `checks.json` (36 frames) — cleaning-design #5 · no Figma · tokens unchanged

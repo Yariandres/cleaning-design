@@ -1,0 +1,90 @@
+<!doctype html><html lang="pl-PL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Nowiutko — usługi v2 (wzorzec)</title><style>@font-face{font-family:"Figtree";src:url(../stroller/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0000-00FF,U+2013-2014,U+201E,U+201D,U+00B2}@font-face{font-family:"Figtree";src:url(../stroller/fonts/figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0100-024F}@font-face{font-family:"Bricolage";src:url(../stroller/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0000-00FF,U+2013-2014,U+201E,U+201D,U+00B2}@font-face{font-family:"Bricolage";src:url(../stroller/fonts/bricolage-grotesque-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0100-024F}*{box-sizing:border-box;margin:0;padding:0}body{font:400 1rem/1.55 Figtree,sans-serif;background:#F5FAF8;color:#304D47}
+h2{font-family:Bricolage,sans-serif;font-weight:800;color:#12302B;font-size:clamp(1.85rem,3.6vw,2.75rem);line-height:1.1}a{color:inherit}
+.nw-home{--p500:#0E6E5C;--p700:#0B473B;--s100:#FFF1C9;--s300:#FFD45C;--s950:#3A2A00;--n500:#4E6B65;--n700:#304D47;--n900:#12302B;--border:#CFE3DB;--text-muted:#4E6B65;--r-xl:22px;--body:Figtree,sans-serif;--display:Bricolage,sans-serif}
+.c{width:100%;max-width:70rem;margin-inline:auto;padding-inline:16px}@media(min-width:1152px){.c{max-width:calc(70rem + 32px)}}
+section{padding-block:clamp(56px,8vw,96px)}.eyebrow{font:700 .8125rem/1 Figtree;letter-spacing:.08em;text-transform:uppercase;color:var(--p500)}
+.head{display:grid;gap:12px;margin-bottom:clamp(24px,4vw,48px)}.lede{font-size:1.0625rem;color:#304D47;max-width:640px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.contents{display:contents}
+a:focus-visible{outline:3px solid #12302B;outline-offset:3px}/* Homepage v2: "Co mamy wyczyścić?" bento. Replaces the .svc/.soon rules in home.css. */
+.nw-home .sv-grid{display:grid;gap:12px;list-style:none}
+.nw-home .sv-tile{position:relative;border-radius:var(--r-xl)}
+.nw-home .sv-ph{display:grid;place-items:center;border-radius:14px;background:rgb(255 255 255/.55);color:var(--n500)}
+.nw-home .sv-ph svg{width:28px;height:28px}
+.nw-home .sv-ph img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.nw-home .sv-title{font-family:var(--display);font-weight:800;line-height:1.15;color:var(--n900);text-wrap:balance}
+.nw-home .sv-title a{color:inherit;text-decoration:none}
+.nw-home .sv-title a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.nw-home .sv-tile:has(a:focus-visible){outline:3px solid var(--n900);outline-offset:3px}
+.nw-home .sv-tile a:focus-visible{outline:none}
+.nw-home .sv-promise{color:var(--n700);font-size:.9375rem;line-height:1.45;text-wrap:pretty}
+.nw-home .sv-price{display:flex;white-space:nowrap;align-items:baseline;gap:5px;font-family:var(--display);font-weight:800;color:var(--n900);font-variant-numeric:tabular-nums}
+.nw-home .sv-price small{font:600 .8125rem var(--body);color:var(--n500)}
+.nw-home .sv-season{display:inline-flex;align-items:center;gap:6px;width:fit-content;padding:4px 10px;border-radius:999px;background:var(--s100);color:var(--s950);font-weight:700;font-size:.75rem}
+.nw-home .sv-season::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--s300)}
+.nw-home .sv-wa{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--p700);font-weight:700;font-size:.875rem;text-decoration:underline;text-underline-offset:3px}
+.nw-home .sv-wa svg{width:18px;height:18px}
+.nw-home .sv-more{display:inline-flex;white-space:nowrap;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 2px var(--n900);color:var(--n900);font-weight:700;font-size:.875rem}
+.nw-home .sv-more svg{width:16px;height:16px}
+.nw-home .sv-note{margin-top:20px;text-align:center;color:var(--text-muted);font-size:.875rem}
+
+/* Phones: featured tile, then compact rows (image 96px left) */
+.nw-home .sv-feat{display:grid;gap:10px;padding:16px;background:var(--s100)}
+.nw-home .sv-feat .sv-ph{aspect-ratio:16/9}
+.nw-home .sv-feat .sv-title{font-size:1.375rem}
+.nw-home .sv-feat .sv-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.nw-home .sv-feat .sv-price{font-size:1.5rem}
+.nw-home .sv-row{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:10px;background:#fff;border:1px solid var(--border)}
+.nw-home .sv-row .sv-ph{width:96px;aspect-ratio:12/13;background:var(--tint)}
+.nw-home .sv-row .sv-body{display:grid;align-content:start;gap:2px}
+.nw-home .sv-row .sv-title{font-size:1.0625rem}
+.nw-home .sv-row .sv-price{font-size:1.1875rem}
+.nw-home .sv-row .sv-promise,.nw-home .sv-row .sv-foot-btn{display:none}
+.nw-home .sv-row .sv-season{margin-bottom:4px}
+
+/* From 900px: bento. Featured spans two rows; four tinted tiles in a 2×2 */
+@media (min-width:900px){
+  .nw-home .sv-grid{grid-template-columns:minmax(0,1.25fr) repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(330px,auto));gap:20px}
+  .nw-home .sv-feat{grid-row:span 2;gap:14px;padding:32px;grid-template-rows:auto auto 1fr auto;align-content:stretch}
+  .nw-home .sv-feat .sv-ph{order:3;aspect-ratio:auto;min-height:240px}
+  .nw-home .sv-feat .sv-foot{order:4}
+  .nw-home .sv-feat .sv-title{font-size:2rem}
+  .nw-home .sv-feat .sv-promise{font-size:1.0625rem}
+  .nw-home .sv-feat .sv-price{font-size:1.875rem}
+  .nw-home .sv-feat .sv-more{min-height:48px;padding:0 22px;font-size:1rem}
+  .nw-home .sv-row{display:flex;flex-direction:column;gap:10px;padding:20px;border:0;background:var(--tint)}
+  .nw-home .sv-row .sv-ph{order:3;width:auto;aspect-ratio:auto;flex:1;min-height:110px;background:rgb(255 255 255/.55)}
+  .nw-home .sv-row .sv-body{display:contents}
+  .nw-home .sv-row .sv-season{order:0}
+  .nw-home .sv-row .sv-title{order:1;font-size:1.25rem}
+  .nw-home .sv-row .sv-promise{display:block;order:2;font-size:.875rem}
+  .nw-home .sv-row .sv-price{order:4;font-size:1.25rem}
+  .nw-home .sv-row .sv-wa{order:5;justify-content:center;width:100%;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 2px var(--n900);color:var(--n900);text-decoration:none;font-size:.9375rem}
+  .nw-home .sv-note{margin-top:32px}
+}
+@media (min-width:1100px){
+  .nw-home .sv-grid{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .nw-home .sv-tile{transition:transform .2s,box-shadow .2s}
+  .nw-home .sv-tile:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgb(18 48 43/.12)}
+}
+</style></head><body class="nw-home">
+<section id="uslugi"><div class="c"><div class="head"><p class="eyebrow">Usługi</p><h2>Co mamy wyczyścić?</h2>
+<p class="lede">Wybierz, co chcesz odświeżyć. Cenę podajemy ze zdjęć, zanim przyjedziemy.</p></div>
+<ul class="sv-grid"><li class="sv-tile sv-feat"><div class="sv-ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12h.01M15 12h.01M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg></div>
+<h3 class="sv-title"><a href="/poznan/pranie-wozkow-i-fotelikow">Pranie wózków i fotelików</a></h3>
+<p class="sv-promise">Bezpieczne środki dla niemowląt. Wózek gotowy na popołudniowy spacer.</p>
+<div class="sv-foot"><p class="sv-price"><small>od</small>90 zł</p><span class="sv-more" aria-hidden="true">Cennik i szczegóły <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></div></li><li class="sv-tile sv-row" style="--tint:#D7F3E6"><div class="sv-ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z"/><path d="M4 18v2M20 18v2M12 4v9"/></svg></div>
+<div class="sv-body"><span class="sv-season">Teraz w sezonie</span><h3 class="sv-title">Kanapy, narożniki i fotele</h3><p class="sv-promise">Goście na Święta? Kanapa gotowa, zanim przyjadą.</p>
+<p class="sv-price"><small>od</small>90 zł</p>
+<span data-nosnippet class="contents"><a class="sv-wa" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="services"><span class="sr-only">Kanapy, narożniki i fotele — </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Wycena na WhatsApp</a></span></div></li><li class="sv-tile sv-row" style="--tint:#EEF8F4"><div class="sv-ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4M12 4v6M2 18h20"/></svg></div>
+<div class="sv-body"><h3 class="sv-title">Materace</h3><p class="sv-promise">Cudzy materac? Odświeżymy go u Ciebie.</p>
+<p class="sv-price"><small>od</small>100 zł</p>
+<span data-nosnippet class="contents"><a class="sv-wa" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="services"><span class="sr-only">Materace — </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Wycena na WhatsApp</a></span></div></li><li class="sv-tile sv-row" style="--tint:#D7F3E6"><div class="sv-ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></div>
+<div class="sv-body"><h3 class="sv-title">Dywany</h3><p class="sv-promise">Pierzemy na miejscu, bez wynoszenia.</p>
+<p class="sv-price"><small>od</small>18 zł/m²</p>
+<span data-nosnippet class="contents"><a class="sv-wa" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="services"><span class="sr-only">Dywany — </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Wycena na WhatsApp</a></span></div></li><li class="sv-tile sv-row" style="--tint:#E3F2EC"><div class="sv-ph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></div>
+<div class="sv-body"><h3 class="sv-title">Wnętrza aut</h3><p class="sv-promise">Tapicerka auta jak nowa, pod Twoim domem.</p>
+<p class="sv-price"><small>od</small>80 zł</p>
+<span data-nosnippet class="contents"><a class="sv-wa" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="services"><span class="sr-only">Wnętrza aut — </span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Wycena na WhatsApp</a></span></div></li></ul><p class="sv-note">Ceny brutto. Dokładną cenę podamy ze zdjęć.</p></div></section></body></html>
