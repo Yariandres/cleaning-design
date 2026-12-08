@@ -1,0 +1,62 @@
+<!doctype html><html lang="pl-PL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Nowiutko — pakiety v3 (wzorzec)</title><style>@font-face{font-family:"Figtree";src:url(../stroller/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0000-00FF,U+2013-2014,U+201E,U+201D}@font-face{font-family:"Figtree";src:url(../stroller/fonts/figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0100-024F}@font-face{font-family:"Bricolage";src:url(../stroller/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0000-00FF,U+2013-2014,U+201E,U+201D}@font-face{font-family:"Bricolage";src:url(../stroller/fonts/bricolage-grotesque-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 900;unicode-range:U+0100-024F}*{box-sizing:border-box;margin:0;padding:0}body{font:400 1rem/1.55 Figtree,sans-serif;background:#F5FAF8;color:#304D47}
+h2{font-family:Bricolage,sans-serif;font-weight:800;color:#12302B;font-size:clamp(1.85rem,3.6vw,2.75rem);line-height:1.1}
+.nw-home{--n100:#E3F2EC;--n500:#4E6B65;--n700:#304D47;--n900:#12302B;--p100:#D7F3E6;--p200:#A0E2CD;--p500:#0E6E5C;--p800:#09342C;--p900:#06231D;--s300:#FFD45C;--s950:#3A2A00;--border:#CFE3DB;--text-muted:#4E6B65;--body:Figtree,sans-serif;--display:Bricolage,sans-serif}
+.c{width:100%;max-width:70rem;margin-inline:auto;padding-inline:16px}@media(min-width:1152px){.c{max-width:calc(70rem + 32px)}}
+section{padding-block:clamp(56px,8vw,96px)}.eyebrow{font:700 .8125rem/1 Figtree;letter-spacing:.08em;text-transform:uppercase;color:var(--p500)}
+.lede{font-size:1.0625rem;color:#304D47;max-width:620px;text-wrap:balance}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.contents{display:contents}
+a:focus-visible{outline:3px solid #12302B;outline-offset:3px}/* Homepage v3: packages. Scoped to .nw-home, new component (HomePackages / HomePackageCard). */
+.nw-home .pk{background:var(--n100)}
+.nw-home .pk-head{display:grid;justify-items:center;gap:12px;text-align:center;margin-bottom:clamp(28px,4.5vw,56px)}
+.nw-home .pk-grid{display:grid;gap:14px;list-style:none}
+.nw-home .pk-card{display:grid;align-content:start;gap:16px;padding:24px 20px;border-radius:22px;background:#fff;border:1px solid var(--border)}
+.nw-home .pk-tag{font:700 .75rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--p500)}
+.nw-home .pk-name{margin-top:6px;font:800 1.375rem/1.15 var(--display);color:var(--n900)}
+.nw-home .pk-for{margin-top:4px;color:var(--n700);font-size:.9375rem;text-wrap:pretty}
+.nw-home .pk-price{display:flex;align-items:baseline;gap:6px;font-family:var(--display);font-weight:800;color:var(--n900);font-variant-numeric:tabular-nums}
+.nw-home .pk-price b{font-size:2.75rem;line-height:1}.nw-home .pk-price span{font-size:1.125rem}
+.nw-home .pk-save{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:6px;font-size:.875rem;color:var(--n500)}
+.nw-home .pk-chip{padding:3px 10px;border-radius:999px;background:var(--p100);color:var(--p900);font-weight:700;font-size:.8125rem}
+.nw-home .pk-list{display:grid;gap:10px;padding-top:16px;border-top:1px solid var(--border);list-style:none}
+.nw-home .pk-list p{color:var(--n500);font-weight:600;font-size:.875rem}
+.nw-home .pk-list li{display:flex;align-items:center;gap:10px;color:var(--n900);font-weight:600}
+.nw-home .pk-list svg{flex:none;width:18px;height:18px;color:var(--p500)}
+.nw-home .pk-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin-top:4px;padding:12px 20px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--n900);color:var(--n900);font-weight:700;text-decoration:none;white-space:nowrap}
+.nw-home .pk-btn svg{width:18px;height:18px}
+.nw-home .pk-note{margin-top:24px;text-align:center;color:var(--text-muted);font-size:.875rem}
+/* Highlighted package (owner's "highlighted" flag): dark teal, white text; the screen's one sun is its saving chip */
+.nw-home .pk-card.is-hi{background:var(--p800);border-color:var(--p800);box-shadow:0 16px 40px rgb(6 35 29/.2)}
+.nw-home .is-hi .pk-tag,.nw-home .is-hi .pk-list p,.nw-home .is-hi .pk-list svg,.nw-home .is-hi .pk-save{color:var(--p200)}
+.nw-home .is-hi .pk-name,.nw-home .is-hi .pk-price,.nw-home .is-hi .pk-list li{color:#fff}
+.nw-home .is-hi .pk-for{color:var(--p100)}
+.nw-home .is-hi .pk-chip{background:var(--s300);color:var(--s950)}
+.nw-home .is-hi .pk-list{border-color:rgb(255 255 255/.18)}
+.nw-home .is-hi .pk-btn{background:#fff;box-shadow:none;color:var(--p900)}
+.nw-home .is-hi .pk-btn:focus-visible{outline-color:#fff}
+@media (min-width:900px){
+  .nw-home .pk-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:24px}
+  .nw-home .pk-card{gap:20px;padding:32px 28px;border-radius:24px}
+  .nw-home .pk-name{font-size:1.5rem}
+  .nw-home .pk-price b{font-size:3.25rem}
+  .nw-home .pk-card.is-hi{padding-block:40px}
+  .nw-home .pk-note{margin-top:40px}
+}
+/* 900–1099px: three narrow cards; tighter sides so the button label stays on one line */
+@media (min-width:900px) and (max-width:1099px){
+  .nw-home .pk-card{padding-inline:20px}
+  .nw-home .pk-btn{padding-inline:12px}
+}
+</style></head><body class="nw-home">
+<section class="pk" id="pakiety"><div class="c"><div class="pk-head"><p class="eyebrow">Pakiety</p><h2>Kilka rzeczy, jedna wizyta</h2>
+<p class="lede">Pierzemy wszystko za jednym przyjazdem, więc płacisz mniej niż osobno.</p></div>
+<ul class="pk-grid"><li class="pk-card"><div><h3 class="pk-name">Nowy Członek Rodziny</h3><p class="pk-for">Gdy w domu pojawi się maluch.</p></div>
+<div><p class="pk-price"><b>319</b><span>zł</span></p></div>
+<ul class="pk-list"><p>W pakiecie:</p><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Materac dwuosobowy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wózek 2w1</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fotelik samochodowy</li></ul>
+<span data-nosnippet class="contents"><a class="pk-btn" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="packages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Zamów na WhatsApp<span class="sr-only">: pakiet Nowy Członek Rodziny</span></a></span></li><li class="pk-card is-hi"><div><h3 class="pk-name">Rodzinny</h3><p class="pk-for">Kanapa i rzeczy malucha za jednym razem.</p></div>
+<div><p class="pk-price"><b>339</b><span>zł</span></p></div>
+<ul class="pk-list"><p>W pakiecie:</p><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Kanapa 3-osobowa</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wózek 2w1</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fotelik samochodowy</li></ul>
+<span data-nosnippet class="contents"><a class="pk-btn" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="packages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Zamów na WhatsApp<span class="sr-only">: pakiet Rodzinny</span></a></span></li><li class="pk-card"><div><h3 class="pk-name">Auto i Maluch</h3><p class="pk-for">Gdy wózek i fotelik jeżdżą z Tobą autem.</p></div>
+<div><p class="pk-price"><b>409</b><span>zł</span></p></div>
+<ul class="pk-list"><p>W pakiecie:</p><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tapicerka auta (5 miejsc)</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Wózek 2w1</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fotelik samochodowy</li></ul>
+<span data-nosnippet class="contents"><a class="pk-btn" href="https://wa.me/48736369704?text=" data-cta="whatsapp" data-cta-pos="packages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Zamów na WhatsApp<span class="sr-only">: pakiet Auto i Maluch</span></a></span></li></ul><p class="pk-note">Ceny brutto. Pakiet zamówisz na WhatsApp albo telefonicznie.</p></div></section></body></html>

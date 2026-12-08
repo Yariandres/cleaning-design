@@ -1,0 +1,41 @@
+/* Homepage v3: packages. Scoped to .nw-home, new component (HomePackages / HomePackageCard). */
+.nw-home .pk{background:var(--n100)}
+.nw-home .pk-head{display:grid;justify-items:center;gap:12px;text-align:center;margin-bottom:clamp(28px,4.5vw,56px)}
+.nw-home .pk-grid{display:grid;gap:14px;list-style:none}
+.nw-home .pk-card{display:grid;align-content:start;gap:16px;padding:24px 20px;border-radius:22px;background:#fff;border:1px solid var(--border)}
+.nw-home .pk-tag{font:700 .75rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--p500)}
+.nw-home .pk-name{margin-top:6px;font:800 1.375rem/1.15 var(--display);color:var(--n900)}
+.nw-home .pk-for{margin-top:4px;color:var(--n700);font-size:.9375rem;text-wrap:pretty}
+.nw-home .pk-price{display:flex;align-items:baseline;gap:6px;font-family:var(--display);font-weight:800;color:var(--n900);font-variant-numeric:tabular-nums}
+.nw-home .pk-price b{font-size:2.75rem;line-height:1}.nw-home .pk-price span{font-size:1.125rem}
+.nw-home .pk-save{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:6px;font-size:.875rem;color:var(--n500)}
+.nw-home .pk-chip{padding:3px 10px;border-radius:999px;background:var(--p100);color:var(--p900);font-weight:700;font-size:.8125rem}
+.nw-home .pk-list{display:grid;gap:10px;padding-top:16px;border-top:1px solid var(--border);list-style:none}
+.nw-home .pk-list p{color:var(--n500);font-weight:600;font-size:.875rem}
+.nw-home .pk-list li{display:flex;align-items:center;gap:10px;color:var(--n900);font-weight:600}
+.nw-home .pk-list svg{flex:none;width:18px;height:18px;color:var(--p500)}
+.nw-home .pk-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;margin-top:4px;padding:12px 20px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--n900);color:var(--n900);font-weight:700;text-decoration:none;white-space:nowrap}
+.nw-home .pk-btn svg{width:18px;height:18px}
+.nw-home .pk-note{margin-top:24px;text-align:center;color:var(--text-muted);font-size:.875rem}
+/* Highlighted package (owner's "highlighted" flag): dark teal, white text; the screen's one sun is its saving chip */
+.nw-home .pk-card.is-hi{background:var(--p800);border-color:var(--p800);box-shadow:0 16px 40px rgb(6 35 29/.2)}
+.nw-home .is-hi .pk-tag,.nw-home .is-hi .pk-list p,.nw-home .is-hi .pk-list svg,.nw-home .is-hi .pk-save{color:var(--p200)}
+.nw-home .is-hi .pk-name,.nw-home .is-hi .pk-price,.nw-home .is-hi .pk-list li{color:#fff}
+.nw-home .is-hi .pk-for{color:var(--p100)}
+.nw-home .is-hi .pk-chip{background:var(--s300);color:var(--s950)}
+.nw-home .is-hi .pk-list{border-color:rgb(255 255 255/.18)}
+.nw-home .is-hi .pk-btn{background:#fff;box-shadow:none;color:var(--p900)}
+.nw-home .is-hi .pk-btn:focus-visible{outline-color:#fff}
+@media (min-width:900px){
+  .nw-home .pk-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;gap:24px}
+  .nw-home .pk-card{gap:20px;padding:32px 28px;border-radius:24px}
+  .nw-home .pk-name{font-size:1.5rem}
+  .nw-home .pk-price b{font-size:3.25rem}
+  .nw-home .pk-card.is-hi{padding-block:40px}
+  .nw-home .pk-note{margin-top:40px}
+}
+/* 900–1099px: three narrow cards; tighter sides so the button label stays on one line */
+@media (min-width:900px) and (max-width:1099px){
+  .nw-home .pk-card{padding-inline:20px}
+  .nw-home .pk-btn{padding-inline:12px}
+}
