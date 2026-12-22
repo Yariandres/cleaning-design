@@ -1,7 +1,7 @@
 {
  "320x640": {
   "scrollW": 320,
-  "pageH": 1109,
+  "pageH": 1066,
   "h1Bottom": 369,
   "whatsappBottom": 562,
   "callBottom": 622,
@@ -12,7 +12,7 @@
  },
  "375x667": {
   "scrollW": 375,
-  "pageH": 1034,
+  "pageH": 991,
   "h1Bottom": 317,
   "whatsappBottom": 510,
   "callBottom": 570,
@@ -24,9 +24,9 @@
  "390x844": {
   "scrollW": 390,
   "pageH": 997,
-  "h1Bottom": 306,
-  "whatsappBottom": 473,
-  "callBottom": 533,
+  "h1Bottom": 316,
+  "whatsappBottom": 483,
+  "callBottom": 543,
   "small": 0,
   "broken": 0,
   "h1": 1,
@@ -35,9 +35,9 @@
  "768x1024": {
   "scrollW": 768,
   "pageH": 1156,
-  "h1Bottom": 454,
-  "whatsappBottom": 594,
-  "callBottom": 594,
+  "h1Bottom": 464,
+  "whatsappBottom": 604,
+  "callBottom": 604,
   "small": 0,
   "broken": 0,
   "h1": 1,
@@ -46,9 +46,9 @@
  "900x800": {
   "scrollW": 900,
   "pageH": 901,
-  "h1Bottom": 361,
-  "whatsappBottom": 510,
-  "callBottom": 510,
+  "h1Bottom": 371,
+  "whatsappBottom": 520,
+  "callBottom": 520,
   "small": 0,
   "broken": 0,
   "h1": 1,
@@ -56,7 +56,7 @@
  },
  "1024x768": {
   "scrollW": 1024,
-  "pageH": 876,
+  "pageH": 856,
   "h1Bottom": 359,
   "whatsappBottom": 508,
   "callBottom": 508,
@@ -68,9 +68,9 @@
  "1440x900": {
   "scrollW": 1440,
   "pageH": 980,
-  "h1Bottom": 411,
-  "whatsappBottom": 560,
-  "callBottom": 560,
+  "h1Bottom": 421,
+  "whatsappBottom": 570,
+  "callBottom": 570,
   "small": 0,
   "broken": 0,
   "h1": 1,
