@@ -9,9 +9,10 @@
 .nw-home .hh .lede{margin-top:16px;max-width:36rem;color:var(--n900);font-size:1.0625rem;text-wrap:pretty}
 .nw-home .hh-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:100%;margin-top:24px}
 .nw-home .hh-btns>*{flex:1 1 250px}
-.nw-home .hh-note{margin-top:20px;text-shadow:0 0 6px #fff,0 0 14px #fff,0 0 24px rgb(255 255 255/.9)}
-.nw-home .hh-promise{color:var(--n900);font-weight:500;font-size:.93rem}
+.nw-home .hh-note{margin-top:20px;padding:10px 20px;border-radius:0;background:var(--n900)}
+.nw-home .hh-promise{color:#fff;font-weight:500;font-size:.93rem}
 .nw-home .hh-hours{margin-top:2px}
+.nw-home .hh-hours .nb{white-space:nowrap}
 
 .nw-home .hp{background:#fff;border-block:1px solid var(--border)}
 .nw-home .hp ul{display:grid;gap:12px;padding-block:20px;list-style:none}

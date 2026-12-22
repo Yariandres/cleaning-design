@@ -40,7 +40,7 @@ html = f"""<!doctype html><html lang="pl-PL"><head><meta charset="utf-8"><meta n
 <h1 class="hh-h1">{nb("Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach")}</h1>
 <p class="lede">{nb("Przyjeżdżamy z własnym sprzętem i pierzemy u Ciebie, na miejscu: wózki, foteliki, kanapy, materace, dywany i wnętrza aut.")}</p>
 <div data-nosnippet class="hh-btns"><a class="btn solid" href="{cta}">{camera}Wyślij zdjęcia na WhatsApp</a><a class="btn line" href="tel:+48736369704">{phone}Zadzwoń: 736 369 704</a></div>
-<div data-nosnippet class="hh-note"><p class="hh-promise">{nb("2–3 zdjęcia wystarczą. Cenę podamy dziś.")}</p><p class="hh-promise hh-hours">Odpisujemy pn–pt 9:00–17:00, sob 9:00–14:00</p></div>
+<div data-nosnippet class="hh-note"><p class="hh-promise">{nb("2–3 zdjęcia wystarczą. Cenę podamy dziś.")}</p><p class="hh-promise hh-hours">Odpisujemy pn–pt 9:00–17:00, <span class="nb">sob 9:00–14:00</span></p></div>
 </div></section>
 <div class="hp"><div class="c"><ul>{li}</ul></div></div>
 </main></body></html>"""
