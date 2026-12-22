@@ -1,5 +1,7 @@
 # Handoff changelog
 
+2026-12-22 — `homepage-v4` — Homepage hero revision: the owner's portrait, sun circle and mint panel are replaced by a full-height stock photo (Unsplash, Prydumano Design) with all the text centred in a light, square-cornered box and the hours in a dark square box; no wash or gradient over the photo; art-directed phone crop; hero fills the screen below the header; wording unchanged, photo decorative (`alt=""`). cleaning-sell-system #43, #13.
+
 2026-12-08 — `homepage-v3` — New homepage packages section after the services: three equal cards (Nowy Członek Rodziny, Rodzinny, Auto i Maluch) with tag, name, "for" line, gross price, "osobno" strike-through and a saving chip, item list and one "Zamów na WhatsApp" button each; the owner's highlighted package becomes a dark teal card with the sun chip, no popularity claim; all values from package data. cleaning-sell-system #43, #13.
 
 2026-12-07 — `homepage-v2` — Homepage services as a bento: stroller tile largest (link to its page), sofa, mattress, rug and car tiles with a one-line promise, "od" price from data, "Teraz w sezonie" badge and a labelled "Wycena na WhatsApp" link; compact rows on phones; icon placeholders until photos exist. cleaning-sell-system #43, #13.

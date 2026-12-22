@@ -34,7 +34,7 @@ html = f"""<!doctype html><html lang="pl-PL"><head><meta charset="utf-8"><meta n
 <header><div class="c"><a href="#"><img src="../../handoff/brand/logo/logo.svg" alt="Nowiutko" width="355" height="100"></a>
 <div class="act"><a class="tel" href="tel:+48736369704">{phone}<span>736 369 704</span></a><a class="btn solid" href="{cta}">{camera}Wyślij zdjęcia na WhatsApp</a></div></div></header>
 <main>
-<section class="hh"><picture><source media="(min-width:768px)" srcset="assets/hero-room-1400.jpg 1400w, assets/hero-room-2400.jpg 2400w" sizes="100vw"><img class="hh-bg" src="assets/hero-room-900x1450.jpg" width="900" height="1451" alt="Jasny salon z oliwkową sofą narożną i dużym oknem" fetchpriority="high"></picture>
+<section class="hh"><picture><source media="(min-width:768px)" srcset="assets/hero-room-1400.jpg 1400w, assets/hero-room-2400.jpg 2400w" sizes="100vw"><img class="hh-bg" src="assets/hero-room-900x1450.jpg" width="900" height="1451" alt="" fetchpriority="high"></picture>
 <div class="c hh-wrap"><div class="hh-box">
 <p class="hh-voice">{nb("Świeżo i jak nowe — bez wychodzenia z domu.")}</p>
 <h1 class="hh-h1">{nb("Nowiutko — pranie tapicerki, wózków i aut u Ciebie w Poznaniu i okolicach")}</h1>
