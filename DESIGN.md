@@ -113,7 +113,7 @@ Source of values: `prototypes/homepage-v5/theme-dark.css`. The 50-950 scales do 
 
 - **Three fonts:** DM Mono (400, 500) is back for eyebrows, phone numbers, zone fees and package tags. Owner's decision; it replaces the two-family limit and needs self-hosting with Latin Extended.
 - **Focus ring:** 3px sun on dark surfaces, `primary-900` on the mint final band.
-- **Headline underline:** a thin sun line under the words (`88%` stop), never behind them: light text on yellow is unreadable.
+- **Headline highlight:** the mockup's sun band behind the lower part of the words (`62%` stop), as the owner asked on 2026-12-29. Light text on it is about 1.4:1 where they overlap, so use it only on very large headings, on words that stay readable from their upper part.
 - **Logo on dark:** same badge, wordmark `#E7F4EF` (`prototypes/homepage-v5/logo-dark.svg`), awaiting the owner's approval.
 - Contrast on the homepage draft: lowest pair 5.35:1 (`checks.json`; AA needs 4.5).
 - **Still to define:** dark status colours, form fields and the cookie banner (with the quote form), and whether the admin goes dark too.
