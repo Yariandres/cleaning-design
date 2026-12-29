@@ -95,6 +95,29 @@ Two things in the approved mockup **failed** and are changed (changelog 2026-11-
 - **Focus:** 3px outline, 3px offset, `neutral-900` on light surfaces and white on `primary` or ink surfaces, on every interactive element. Nuxt UI's own solid-button focus ring (the colour at 25% opacity) is too faint and must be overridden.
 - **Field borders:** `neutral-400` (not `neutral-200`), on white cards. Fields do not sit directly on a `neutral-100` band.
 
+## Dark theme (owner, 2026-12-29; DRAFT until `homepage-v5` is approved)
+
+The owner chose the mockup's dark look for the whole site. **Dark replaces light; there is no switch.** Where a rule elsewhere in this file says "light only", or gives a light surface or text colour, this section wins for pages designed from now on. Pages already live stay light until their dark version is handed over; the whole public site should switch in one release. `handoff/tokens/` still holds the light values and changes with the handover.
+
+Source of values: `prototypes/homepage-v5/theme-dark.css`. The 50-950 scales do not change; only what the Nuxt UI variables point to.
+
+| Role | Nuxt UI variable | Value |
+|---|---|---|
+| Page / band / card | `--ui-bg` / `--ui-bg-muted` / `--ui-bg-elevated` | `#0D1B19` / `#132724` / `#18302C` |
+| Headings / body / muted text | `--ui-text-highlighted` / `--ui-text` / `--ui-text-muted` | `#E7F4EF` / `#C3D9D2` / `#9DBAB2` |
+| Dividers / field borders | `--ui-border` / `--ui-border-accented` | `#284540` / `neutral-400` |
+| The one action | `--ui-primary` | `primary-300` `#5FD1B5`, hover `primary-200` |
+| Text on it | `--ui-text-inverted` | `primary-900` `#06231D` |
+| Sun, text on sun | custom | `#F3C845`, `#2A1E00` |
+| Service tiles | custom | stroller `#3B3313`, sofa and rug `#1F4A3E`, mattress `#18302C`, car `#1E3934` |
+
+- **Three fonts:** DM Mono (400, 500) is back for eyebrows, phone numbers, zone fees and package tags. Owner's decision; it replaces the two-family limit and needs self-hosting with Latin Extended.
+- **Focus ring:** 3px sun on dark surfaces, `primary-900` on the mint final band.
+- **Headline underline:** a thin sun line under the words (`88%` stop), never behind them: light text on yellow is unreadable.
+- **Logo on dark:** same badge, wordmark `#E7F4EF` (`prototypes/homepage-v5/logo-dark.svg`), awaiting the owner's approval.
+- Contrast on the homepage draft: lowest pair 5.35:1 (`checks.json`; AA needs 4.5).
+- **Still to define:** dark status colours, form fields and the cookie banner (with the quote form), and whether the admin goes dark too.
+
 ## Type
 
 **Two families only**, self-hosted through `@nuxt/fonts` (no requests to Google at runtime). Both are variable fonts under the SIL Open Font License 1.1, and both contain every Polish letter (ą ć ę ł ń ó ś ź ż and capitals), „ ” – — … and tabular figures. Checked on the Fontsource files, 2026-11-12.
@@ -203,6 +226,7 @@ Accent use is limited to small surfaces (icon, eyebrow, highlight underline, ill
 
 ## Changelog
 
+- 2026-12-29 — **Dark theme for the whole site** (owner; draft until `homepage-v5` is approved): new "Dark theme" section, dark only, DM Mono back as a third font. Reverses the 2026-11-12 "light only, two fonts" decision, so the developer's `docs/design-constraints.md` has to change with the handover.
 - 2026-11-08 — Created from the approved stroller mockup.
 - 2026-11-09 — Brand Nowiutko: chamomile symbol, one look with per-service accents (accent values for pets, mattresses and car still to define).
 - 2026-11-12 — Dev note #1 (Nuxt UI, Lucide, light only): **removed dark mode**; colours rebuilt as Nuxt UI semantic names with 50–950 scales (old `--paper/--band/--card/--ink/--muted/--line/--accent/--sun` map onto them, same values at the anchors); **fonts cut from three to two** (DM Mono dropped for Figtree) and self-hosted; radius is one base value (6px) that reproduces the 12/18/24px sizes; spacing on a 4px grid; 44px minimum control height; icons Lucide plus custom 24px 2px-stroke SVGs; share-image, image-ratio and motion rules added. **Contrast fixes:** focus ring changed from sun yellow (1.3:1) to ink or white, field borders from `--line` (1.3:1) to `neutral-400` (3.4:1). FAQ accordion must not unmount closed answers (SEO). Pets and mattress accents still open (Job C).
