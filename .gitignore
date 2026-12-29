@@ -7,3 +7,5 @@ __pycache__/
 
 # owner's original source images (about 19 MB); the handover uses the exported JPGs in handoff/
 /photos/
+
+/prototypes
