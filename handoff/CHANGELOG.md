@@ -1,5 +1,7 @@
 # Handoff changelog
 
+2026-12-29 — `homepage-v5` — Dark homepage, replacing the whole page: the owner's mockup hero with a chat example, the v2 services and v3 packages in dark colours, zones with fees, FAQ and a short quote form (off until sending is built; drawn as `state-form-off.html`). New for the whole site: dark only, DM Mono as a third font, `logo-dark.svg`. Not to be released before the other public pages have dark designs and the SEO desk has reviewed the new H1. The reference HTML is inside the page folder; no Pencil file. `tokens/` unchanged: the dark values are in the page's `theme-dark.css`. cleaning-sell-system #43, #13.
+
 2026-12-22 — `homepage-v4` — Homepage hero revision: the owner's portrait, sun circle and mint panel are replaced by a full-height stock photo (Unsplash, Prydumano Design) with all the text centred in a light, square-cornered box and the hours in a dark square box; no wash or gradient over the photo; art-directed phone crop; hero fills the screen below the header; wording unchanged, photo decorative (`alt=""`). cleaning-sell-system #43, #13.
 
 2026-12-08 — `homepage-v3` — New homepage packages section after the services: three equal cards (Nowy Członek Rodziny, Rodzinny, Auto i Maluch) with tag, name, "for" line, gross price, "osobno" strike-through and a saving chip, item list and one "Zamów na WhatsApp" button each; the owner's highlighted package becomes a dark teal card with the sun chip, no popularity claim; all values from package data. cleaning-sell-system #43, #13.

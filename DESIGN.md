@@ -95,11 +95,11 @@ Two things in the approved mockup **failed** and are changed (changelog 2026-11-
 - **Focus:** 3px outline, 3px offset, `neutral-900` on light surfaces and white on `primary` or ink surfaces, on every interactive element. Nuxt UI's own solid-button focus ring (the colour at 25% opacity) is too faint and must be overridden.
 - **Field borders:** `neutral-400` (not `neutral-200`), on white cards. Fields do not sit directly on a `neutral-100` band.
 
-## Dark theme (owner, 2026-12-29; DRAFT until `homepage-v5` is approved)
+## Dark theme (owner, 2026-12-29; handed over with `homepage-v5`)
 
-The owner chose the mockup's dark look for the whole site. **Dark replaces light; there is no switch.** Where a rule elsewhere in this file says "light only", or gives a light surface or text colour, this section wins for pages designed from now on. Pages already live stay light until their dark version is handed over; the whole public site should switch in one release. `handoff/tokens/` still holds the light values and changes with the handover.
+The owner chose the mockup's dark look for the whole site. **Dark replaces light; there is no switch.** Where a rule elsewhere in this file says "light only", or gives a light surface or text colour, this section wins for pages designed from now on. Pages already live stay light until their dark version is handed over; the whole public site should switch in one release. `handoff/tokens/` still holds the light values; it changes when the last public page has its dark design.
 
-Source of values: `prototypes/homepage-v5/theme-dark.css`. The 50-950 scales do not change; only what the Nuxt UI variables point to.
+Source of values: `handoff/pages/homepage-v5/theme-dark.css`. The 50-950 scales do not change; only what the Nuxt UI variables point to.
 
 | Role | Nuxt UI variable | Value |
 |---|---|---|
@@ -114,8 +114,8 @@ Source of values: `prototypes/homepage-v5/theme-dark.css`. The 50-950 scales do 
 - **Three fonts:** DM Mono (400, 500) is back for eyebrows, phone numbers, zone fees and package tags. Owner's decision; it replaces the two-family limit and needs self-hosting with Latin Extended.
 - **Focus ring:** 3px sun on dark surfaces, `primary-900` on the mint final band.
 - **Headline highlight:** the mockup's sun band behind the lower part of the words (`62%` stop), as the owner asked on 2026-12-29. Light text on it is about 1.4:1 where they overlap, so use it only on very large headings, on words that stay readable from their upper part.
-- **Logo on dark:** same badge, wordmark `#E7F4EF` (`prototypes/homepage-v5/logo-dark.svg`), awaiting the owner's approval.
-- Contrast on the homepage draft: lowest pair 5.35:1 (`checks.json`; AA needs 4.5).
+- **Logo on dark:** same badge, wordmark `#E7F4EF` (`handoff/brand/logo/logo-dark.svg`).
+- Contrast on the homepage: lowest pair 4.79:1 on solid backgrounds (AA needs 4.5); the headline highlight is the known exception.
 - **Still to define:** dark status colours, form fields and the cookie banner (with the quote form), and whether the admin goes dark too.
 
 ## Type
@@ -226,7 +226,7 @@ Accent use is limited to small surfaces (icon, eyebrow, highlight underline, ill
 
 ## Changelog
 
-- 2026-12-29 — **Dark theme for the whole site** (owner; draft until `homepage-v5` is approved): new "Dark theme" section, dark only, DM Mono back as a third font. Reverses the 2026-11-12 "light only, two fonts" decision, so the developer's `docs/design-constraints.md` has to change with the handover.
+- 2026-12-29 — **Dark theme for the whole site** (owner; handed over with `homepage-v5`): new "Dark theme" section, dark only, DM Mono back as a third font. Reverses the 2026-11-12 "light only, two fonts" decision, so the developer's `docs/design-constraints.md` has to change with the handover.
 - 2026-11-08 — Created from the approved stroller mockup.
 - 2026-11-09 — Brand Nowiutko: chamomile symbol, one look with per-service accents (accent values for pets, mattresses and car still to define).
 - 2026-11-12 — Dev note #1 (Nuxt UI, Lucide, light only): **removed dark mode**; colours rebuilt as Nuxt UI semantic names with 50–950 scales (old `--paper/--band/--card/--ink/--muted/--line/--accent/--sun` map onto them, same values at the anchors); **fonts cut from three to two** (DM Mono dropped for Figtree) and self-hosted; radius is one base value (6px) that reproduces the 12/18/24px sizes; spacing on a 4px grid; 44px minimum control height; icons Lucide plus custom 24px 2px-stroke SVGs; share-image, image-ratio and motion rules added. **Contrast fixes:** focus ring changed from sun yellow (1.3:1) to ink or white, field borders from `--line` (1.3:1) to `neutral-400` (3.4:1). FAQ accordion must not unmount closed answers (SEO). Pets and mattress accents still open (Job C).

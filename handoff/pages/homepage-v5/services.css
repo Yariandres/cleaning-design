@@ -1,0 +1,56 @@
+/* Services bento (approved homepage-v2 layout) in the dark theme. Uses the page's own tokens. */
+.sv-grid{--on-dark:rgb(255 255 255/.07);display:grid;gap:12px;list-style:none;margin:36px 0 0;padding:0}
+.sv-tile{position:relative;border-radius:var(--r)}
+.sv-ph{display:grid;place-items:center;border-radius:14px;background:var(--on-dark);color:var(--muted)}
+.sv-ph svg{width:28px;height:28px}
+.sv-title{font-weight:800;line-height:1.15}
+.sv-title a{text-decoration:none}
+.sv-title a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.sv-tile:has(a:focus-visible){outline:3px solid var(--sun);outline-offset:3px}
+.sv-tile a:focus-visible{outline:none}
+.sv-promise{color:var(--soft);font-size:.9375rem;line-height:1.45;text-wrap:pretty}
+.sv-price{display:flex;white-space:nowrap;align-items:baseline;gap:5px;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums}
+.sv-price small{font:600 .8125rem var(--body);color:var(--soft)}
+.sv-wa{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--accent);font-weight:700;font-size:.875rem;text-decoration:underline;text-underline-offset:3px}
+.sv-wa svg{width:18px;height:18px;flex:none}
+.sv-more{display:inline-flex;white-space:nowrap;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink);font-weight:700;font-size:.875rem}
+.sv-more svg{width:16px;height:16px}
+.sv-note{margin-top:20px;text-align:center;color:var(--muted);font-size:.875rem}
+
+/* Phones: featured tile, then compact rows */
+.sv-feat{display:grid;gap:10px;padding:16px;background:var(--tint-sun)}
+.sv-feat .sv-ph{aspect-ratio:16/9;color:var(--sun)}
+.sv-feat .sv-title{font-size:1.375rem}
+.sv-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.sv-feat .sv-price{font-size:1.5rem}
+.sv-row{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:10px;background:var(--card);border:1px solid var(--line)}
+.sv-row .sv-ph{width:96px;aspect-ratio:12/13}
+.sv-body{display:grid;align-content:start;gap:2px}
+.sv-row .sv-title{font-size:1.0625rem}
+.sv-row .sv-price{font-size:1.1875rem}
+.sv-row .sv-promise{display:none}
+
+/* From 900px: bento */
+@media (min-width:900px){
+  .sv-grid{grid-template-columns:minmax(0,1.25fr) repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(330px,auto));gap:20px}
+  .sv-feat{grid-row:span 2;gap:14px;padding:32px;grid-template-rows:auto auto 1fr auto}
+  .sv-feat .sv-ph{order:3;aspect-ratio:auto;min-height:240px}
+  .sv-feat .sv-foot{order:4}
+  .sv-feat .sv-title{font-size:2rem}
+  .sv-feat .sv-promise{font-size:1.0625rem}
+  .sv-feat .sv-price{font-size:1.875rem}
+  .sv-more{min-height:48px;padding:0 22px;font-size:1rem}
+  .sv-row{display:flex;flex-direction:column;gap:10px;padding:20px;border:0;background:var(--tint)}
+  .sv-row .sv-ph{order:3;width:auto;aspect-ratio:auto;flex:1;min-height:110px}
+  .sv-body{display:contents}
+  .sv-row .sv-title{order:1;font-size:1.25rem}
+  .sv-row .sv-promise{display:block;order:2;font-size:.875rem}
+  .sv-row .sv-price{order:4;font-size:1.25rem}
+  .sv-row .sv-wa{order:5;justify-content:center;width:100%;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink);text-decoration:none;font-size:.9375rem}
+  .sv-note{margin-top:32px}
+}
+@media (min-width:1100px){.sv-grid{grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr))}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .sv-tile{transition:transform .2s,box-shadow .2s}
+  .sv-tile:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgb(0 0 0/.35)}
+}

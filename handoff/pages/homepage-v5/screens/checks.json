@@ -1,0 +1,283 @@
+{
+ "page 320x640": {
+  "broken": 0,
+  "smallTxt": [
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 320,
+  "pageH": 8937,
+  "uTop": 1614.625,
+  "uH": 1357.375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 375x667": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 375,
+  "pageH": 8387,
+  "uTop": 1514.21875,
+  "uH": 1221.1875,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 3,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 390x844": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 390,
+  "pageH": 8327,
+  "uTop": 1476.90625,
+  "uH": 1229.625,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 3,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 768x1024": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 768,
+  "pageH": 7514,
+  "uTop": 1245.859375,
+  "uH": 1404.109375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 3,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 900x800": {
+  "broken": 0,
+  "smallTxt": [
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 900,
+  "pageH": 5621,
+  "uTop": 1249.890625,
+  "uH": 1041.671875,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 1024x768": {
+  "broken": 0,
+  "smallTxt": [
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 1024,
+  "pageH": 5229,
+  "uTop": 840.3125,
+  "uH": 1044.703125,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "page 1440x900": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "polityka prywatności",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 1440,
+  "pageH": 5453,
+  "uTop": 869.453125,
+  "uH": 1101.34375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 3,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 320x640": {
+  "broken": 0,
+  "smallTxt": [
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 320,
+  "pageH": 7986,
+  "uTop": 1614.625,
+  "uH": 1357.375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 1,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 375x667": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 375,
+  "pageH": 7504,
+  "uTop": 1514.21875,
+  "uH": 1221.1875,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 390x844": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 390,
+  "pageH": 7444,
+  "uTop": 1476.90625,
+  "uH": 1229.625,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 768x1024": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 768,
+  "pageH": 6805,
+  "uTop": 1245.859375,
+  "uH": 1404.109375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 900x800": {
+  "broken": 0,
+  "smallTxt": [
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 900,
+  "pageH": 5154,
+  "uTop": 1249.890625,
+  "uH": 1041.671875,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 1,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 1024x768": {
+  "broken": 0,
+  "smallTxt": [
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 1024,
+  "pageH": 4800,
+  "uTop": 840.3125,
+  "uH": 1044.703125,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 1,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ },
+ "form-off 1440x900": {
+  "broken": 0,
+  "smallTxt": [
+   "Pranie wózków i fotelików",
+   "SMS-em na ten sam numer"
+  ],
+  "scrollW": 1440,
+  "pageH": 5017,
+  "uTop": 869.453125,
+  "uH": 1101.34375,
+  "minContrast": 4.79,
+  "at": "time",
+  "smallLinks": 2,
+  "h1": 1,
+  "fonts": [
+   "Bricolage Grotesque",
+   "DM Mono",
+   "Figtree"
+  ]
+ }
+}

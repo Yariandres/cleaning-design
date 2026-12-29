@@ -1,0 +1,24 @@
+/* Nowiutko dark theme (draft). Values come from design/mockups/pranie-wozkow.html, dark mode.
+   Left: page tokens used by this prototype. Right: the Nuxt UI variable each one maps to. */
+:root{
+  color-scheme:dark;
+  --paper:#0D1B19;      /* --ui-bg */
+  --band:#132724;       /* --ui-bg-muted */
+  --card:#18302C;       /* --ui-bg-elevated */
+  --ink:#E7F4EF;        /* --ui-text-highlighted, --ui-bg-inverted */
+  --soft:#C3D9D2;       /* --ui-text */
+  --muted:#9DBAB2;      /* --ui-text-muted */
+  --line:#284540;       /* --ui-border, --ui-border-muted */
+  --field:#77918A;      /* --ui-border-accented, form field borders (neutral-400) */
+  --accent:#5FD1B5;     /* --ui-primary (primary-300) */
+  --accent-hover:#A0E2CD; /* primary-200 */
+  --accent-ink:#06231D; /* --ui-text-inverted (primary-900) */
+  --sun:#F3C845; --sun-ink:#2A1E00;
+  --bubble-in:#1E3934; --bubble-out:#1F4A3E;
+  /* service tiles */
+  --tint-sun:#3B3313; --tint-teal:#1F4A3E; --tint-card:#18302C; --tint-deep:#1E3934;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:18px;
+}
